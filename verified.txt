@@ -1,0 +1,9 @@
+{
+  cutoffExclusive: 10000000,
+  terms: 1806,
+  primes: 115,
+  first: [ 1933, 16, 100, 784 ],
+  all: 30,
+  primeMask: 24,
+  maskFourier: [ -6, -12 ]
+}
